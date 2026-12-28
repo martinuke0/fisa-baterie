@@ -1,0 +1,11 @@
+{
+  "eligible": true,
+  "blocks": [],
+  "subsidy": 11250.0,
+  "own": 3750.0,
+  "points_own": 10,
+  "points_kwh": 20.0,
+  "points_prev": 25,
+  "points": 55.0,
+  "own_warn": false
+}
