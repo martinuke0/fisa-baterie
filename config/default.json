@@ -1,0 +1,6 @@
+{
+  "max_subsidy": 15000,
+  "lei_per_kwh": 1500,
+  "grant_share": 0.75,
+  "min_kwh": 10
+}

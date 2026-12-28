@@ -1,0 +1,12 @@
+[project]
+name = "fisa-baterie"
+version = "0.1.0"
+description = "Casa Verde Baterii score and eligibility, from published 2026 rules."
+requires-python = ">=3.11"
+readme = "README.md"
+
+[project.scripts]
+fisa-baterie = "fisa_baterie.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

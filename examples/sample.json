@@ -1,0 +1,8 @@
+{
+  "kwh": 10,
+  "project": 15000,
+  "prosumer": true,
+  "previous_funding": false,
+  "chemistry": "lfp",
+  "new_battery": true
+}
