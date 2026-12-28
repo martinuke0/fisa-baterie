@@ -20,6 +20,18 @@ Primești blocajele în română, lângă cifră, ca să le spui la telefon făr
 
 Nu e sfat fiscal și nu e ordonanța AFM. Confirmă ghidul înainte de dosarul real.
 
+## Cum îl arăți
+
+```bash
+PYTHONPATH=src python -m fisa_baterie examples/sample.json
+```
+
+Tastezi `examples/sample.json`: 10 kWh, proiect 15.000, LFP, prosumator.
+
+Înapoi vin `55` puncte și subvenția `11250` lei.
+
+Îi spui să schimbe plafoanele din `config/default.json`, nu codul.
+
 ## Problem
 
 A battery quote under the 2026 public programme is three caps applied at once, then a points formula on top. Sessions open and close, so the lei cap, the lei-per-kWh standard and the minimum size move. Last month's spreadsheet does not. The installer tells the client a number AFM will not pay, or refuses a file that would have scored.
@@ -135,6 +147,8 @@ docker run --rm fisa-baterie examples/sample.json
 ```
 
 No third-party Python packages. `pip install .` only needs setuptools to build the package.
+
+Deploying this for a paying client needs a commercial license; evaluation and private customization are free. See LICENSE.
 
 ## Exit codes
 
